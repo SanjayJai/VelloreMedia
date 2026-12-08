@@ -1,0 +1,70 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#864FFE"/>
+      <stop offset="55%" stop-color="#6A32EA"/>
+      <stop offset="100%" stop-color="#1A1A1C"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 120) scale(240)">
+      <stop stop-color="#83E7EE" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#83E7EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowLime" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(650 380) scale(220)">
+      <stop stop-color="#C6F56F" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#C6F56F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#bgGrad)"/>
+  <rect width="800" height="500" rx="28" fill="url(#glowCyan)"/>
+  <rect width="800" height="500" rx="28" fill="url(#glowLime)"/>
+  <g opacity="0.16" stroke="#FFFFFF" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800M160 0V500M320 0V500M480 0V500M640 0V500"/>
+  </g>
+  <!-- Left phone frame -->
+  <g transform="translate(190 68) rotate(-5)">
+    <rect x="0" y="0" width="210" height="370" rx="30" fill="#13171E" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="2"/>
+    <rect x="12" y="14" width="186" height="342" rx="22" fill="#1D2330"/>
+    <rect x="70" y="22" width="70" height="8" rx="4" fill="#313A4D"/>
+    <rect x="26" y="48" width="158" height="72" rx="14" fill="#864FFE"/>
+    <circle cx="52" cy="84" r="14" fill="#C6F56F"/>
+    <rect x="76" y="72" width="84" height="10" rx="5" fill="#FFFFFF"/>
+    <rect x="76" y="90" width="54" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.65"/>
+    <rect x="26" y="134" width="74" height="76" rx="12" fill="#273042"/>
+    <circle cx="63" cy="160" r="14" fill="#83E7EE" fill-opacity="0.25"/>
+    <circle cx="63" cy="160" r="6" fill="#83E7EE"/>
+    <rect x="40" y="186" width="46" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.8"/>
+    <rect x="110" y="134" width="74" height="76" rx="12" fill="#273042"/>
+    <circle cx="147" cy="160" r="14" fill="#F9EB57" fill-opacity="0.25"/>
+    <circle cx="147" cy="160" r="6" fill="#F9EB57"/>
+    <rect x="124" y="186" width="46" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.8"/>
+    <rect x="26" y="224" width="158" height="62" rx="12" fill="#273042"/>
+    <path d="M40 268L68 250L98 258L130 238L166 244" stroke="#C6F56F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="26" y="300" width="158" height="36" rx="18" fill="#C6F56F"/>
+    <rect x="65" y="314" width="80" height="8" rx="4" fill="#13171E"/>
+  </g>
+  <!-- Right phone frame -->
+  <g transform="translate(415 88) rotate(5)">
+    <rect x="0" y="0" width="210" height="360" rx="30" fill="#FFFFFF" fill-opacity="0.96"/>
+    <rect x="14" y="16" width="182" height="328" rx="22" fill="#F4F5F8"/>
+    <rect x="28" y="34" width="154" height="44" rx="12" fill="#1A1A1C"/>
+    <circle cx="50" cy="56" r="10" fill="#83E7EE"/>
+    <rect x="68" y="51" width="90" height="10" rx="5" fill="#FFFFFF"/>
+    <rect x="28" y="92" width="154" height="108" rx="14" fill="#864FFE" fill-opacity="0.14" stroke="#864FFE" stroke-width="1.5"/>
+    <path d="M52 162C66 128 106 120 120 144C132 166 156 150 162 126" stroke="#864FFE" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="52" cy="162" r="6" fill="#864FFE"/>
+    <circle cx="162" cy="126" r="6" fill="#C6F56F" stroke="#1A1A1C" stroke-width="2"/>
+    <rect x="28" y="214" width="154" height="52" rx="12" fill="#FFFFFF"/>
+    <rect x="42" y="230" width="76" height="8" rx="4" fill="#1A1A1C"/>
+    <rect x="42" y="246" width="52" height="6" rx="3" fill="#864FFE"/>
+    <circle cx="156" cy="240" r="14" fill="#C6F56F"/>
+    <rect x="28" y="280" width="154" height="42" rx="21" fill="#864FFE"/>
+    <rect x="66" y="297" width="78" height="8" rx="4" fill="#FFFFFF"/>
+  </g>
+  <!-- Floating badges -->
+  <rect x="74" y="132" width="128" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.96"/>
+  <circle cx="98" cy="154" r="10" fill="#C6F56F"/>
+  <rect x="116" y="149" width="68" height="10" rx="5" fill="#1A1A1C"/>
+  <rect x="598" y="76" width="132" height="44" rx="22" fill="#13171E" fill-opacity="0.9" stroke="#83E7EE" stroke-width="1.5"/>
+  <circle cx="622" cy="98" r="9" fill="#83E7EE"/>
+  <rect x="640" y="93" width="70" height="10" rx="5" fill="#FFFFFF"/>
+</svg>

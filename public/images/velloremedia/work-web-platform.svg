@@ -1,0 +1,49 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="workWebBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#13171E"/>
+      <stop offset="65%" stop-color="#27184A"/>
+      <stop offset="100%" stop-color="#864FFE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#workWebBg)"/>
+  <circle cx="640" cy="110" r="180" fill="#864FFE" fill-opacity="0.4"/>
+  <circle cx="150" cy="400" r="170" fill="#83E7EE" fill-opacity="0.18"/>
+  <!-- Laptop Screen -->
+  <rect x="92" y="58" width="540" height="330" rx="18" fill="#1F2430" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="2"/>
+  <rect x="108" y="74" width="508" height="298" rx="10" fill="#FCFDFD"/>
+  <!-- Top Navbar inside screen -->
+  <rect x="108" y="74" width="508" height="44" rx="10" fill="#1A1A1C"/>
+  <circle cx="134" cy="96" r="8" fill="#864FFE"/>
+  <rect x="154" y="92" width="70" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="498" y="86" width="94" height="20" rx="10" fill="#C6F56F"/>
+  <!-- Hero block inside website mockup -->
+  <rect x="132" y="136" width="246" height="120" rx="14" fill="#864FFE"/>
+  <rect x="152" y="158" width="150" height="14" rx="7" fill="#FFFFFF"/>
+  <rect x="152" y="182" width="186" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.75"/>
+  <rect x="152" y="198" width="120" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.6"/>
+  <rect x="152" y="220" width="96" height="24" rx="12" fill="#C6F56F"/>
+  <!-- Storefront cards inside website mockup -->
+  <rect x="394" y="136" width="198" height="120" rx="14" fill="#F4F5F8"/>
+  <rect x="410" y="152" width="76" height="88" rx="10" fill="#83E7EE" fill-opacity="0.45"/>
+  <rect x="498" y="152" width="78" height="40" rx="8" fill="#864FFE" fill-opacity="0.2"/>
+  <rect x="498" y="200" width="78" height="40" rx="8" fill="#C6F56F" fill-opacity="0.65"/>
+  <!-- Bottom features grid inside website mockup -->
+  <rect x="132" y="274" width="142" height="80" rx="12" fill="#F4F5F8"/>
+  <rect x="290" y="274" width="142" height="80" rx="12" fill="#F4F5F8"/>
+  <rect x="448" y="274" width="144" height="80" rx="12" fill="#13171E"/>
+  <circle cx="478" cy="314" r="16" stroke="#C6F56F" stroke-width="5"/>
+  <rect x="506" y="304" width="66" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="506" y="320" width="48" height="8" rx="4" fill="#C6F56F"/>
+  <!-- Laptop Base -->
+  <path d="M56 388H668L688 416C688 422 682 428 674 428H50C42 428 36 422 36 416L56 388Z" fill="#31394A"/>
+  <!-- Tablet overlap right -->
+  <rect x="540" y="164" width="206" height="282" rx="22" fill="#13171E" stroke="#83E7EE" stroke-width="2"/>
+  <rect x="554" y="178" width="178" height="254" rx="14" fill="#FFFFFF"/>
+  <rect x="570" y="196" width="146" height="68" rx="12" fill="#864FFE"/>
+  <rect x="586" y="214" width="90" height="10" rx="5" fill="#FFFFFF"/>
+  <rect x="586" y="232" width="62" height="8" rx="4" fill="#C6F56F"/>
+  <rect x="570" y="280" width="66" height="72" rx="10" fill="#F4F5F8"/>
+  <rect x="650" y="280" width="66" height="72" rx="10" fill="#F4F5F8"/>
+  <rect x="570" y="368" width="146" height="44" rx="22" fill="#C6F56F"/>
+</svg>

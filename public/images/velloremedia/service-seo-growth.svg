@@ -1,0 +1,51 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="seoBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#864FFE"/>
+      <stop offset="60%" stop-color="#5821D4"/>
+      <stop offset="100%" stop-color="#13171E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#seoBg)"/>
+  <circle cx="650" cy="110" r="190" fill="#C6F56F" fill-opacity="0.22"/>
+  <circle cx="140" cy="400" r="180" fill="#83E7EE" fill-opacity="0.22"/>
+  <!-- Main white dashboard window -->
+  <rect x="96" y="64" width="608" height="372" rx="24" fill="#FFFFFF" fill-opacity="0.97"/>
+  <!-- Search bar -->
+  <rect x="132" y="96" width="536" height="56" rx="28" fill="#F4F5F8" stroke="#864FFE" stroke-width="2"/>
+  <circle cx="166" cy="124" r="12" stroke="#864FFE" stroke-width="3"/>
+  <path d="M175 133L184 142" stroke="#864FFE" stroke-width="3" stroke-linecap="round"/>
+  <rect x="200" y="118" width="220" height="12" rx="6" fill="#1A1A1C"/>
+  <rect x="556" y="108" width="96" height="32" rx="16" fill="#864FFE"/>
+  <rect x="576" y="120" width="56" height="8" rx="4" fill="#FFFFFF"/>
+  <!-- Left rank & analytics bars -->
+  <rect x="132" y="176" width="320" height="224" rx="18" fill="#13171E"/>
+  <rect x="156" y="200" width="120" height="10" rx="5" fill="#83E7EE"/>
+  <rect x="156" y="220" width="180" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.45"/>
+  <rect x="164" y="334" width="34" height="44" rx="8" fill="#864FFE"/>
+  <rect x="212" y="308" width="34" height="70" rx="8" fill="#864FFE"/>
+  <rect x="260" y="282" width="34" height="96" rx="8" fill="#83E7EE"/>
+  <rect x="308" y="256" width="34" height="122" rx="8" fill="#83E7EE"/>
+  <rect x="356" y="226" width="34" height="152" rx="8" fill="#C6F56F"/>
+  <!-- Right Google 5-star & local pin card -->
+  <rect x="472" y="176" width="196" height="108" rx="18" fill="#F4F5F8"/>
+  <circle cx="504" cy="210" r="16" fill="#864FFE"/>
+  <circle cx="504" cy="208" r="5" fill="#FFFFFF"/>
+  <rect x="532" y="202" width="110" height="10" rx="5" fill="#1A1A1C"/>
+  <rect x="532" y="218" width="76" height="8" rx="4" fill="#6F7679"/>
+  <!-- 5 Gold Stars -->
+  <g fill="#F9EB57" stroke="#E5B800" stroke-width="1">
+    <path d="M500 245L504 253L513 254L506 260L508 269L500 264L492 269L494 260L487 254L496 253Z"/>
+    <path d="M530 245L534 253L543 254L536 260L538 269L530 264L522 269L524 260L517 254L526 253Z"/>
+    <path d="M560 245L564 253L573 254L566 260L568 269L560 264L552 269L554 260L547 254L556 253Z"/>
+    <path d="M590 245L594 253L603 254L596 260L598 269L590 264L582 269L584 260L577 254L586 253Z"/>
+    <path d="M620 245L624 253L633 254L626 260L628 269L620 264L612 269L614 260L607 254L616 253Z"/>
+  </g>
+  <!-- Bottom map readiness pill -->
+  <rect x="472" y="300" width="196" height="100" rx="18" fill="#864FFE"/>
+  <circle cx="510" cy="340" r="18" fill="#C6F56F"/>
+  <rect x="540" y="330" width="104" height="10" rx="5" fill="#FFFFFF"/>
+  <rect x="540" y="348" width="76" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.7"/>
+  <rect x="494" y="372" width="152" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.25"/>
+  <rect x="494" y="372" width="128" height="12" rx="6" fill="#C6F56F"/>
+</svg>

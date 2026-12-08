@@ -1,0 +1,40 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="workReelsBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#13171E"/>
+      <stop offset="50%" stop-color="#361E6E"/>
+      <stop offset="100%" stop-color="#864FFE"/>
+    </linearGradient>
+    <linearGradient id="reelScreen" x1="0" y1="0" x2="0" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#864FFE"/>
+      <stop offset="60%" stop-color="#FF7A59"/>
+      <stop offset="100%" stop-color="#1A1A1C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#workReelsBg)"/>
+  <circle cx="670" cy="120" r="190" fill="#83E7EE" fill-opacity="0.22"/>
+  <circle cx="140" cy="400" r="180" fill="#F9EB57" fill-opacity="0.18"/>
+  <!-- Studio tablet on left -->
+  <rect x="74" y="102" width="380" height="296" rx="22" fill="#0F1217" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="2"/>
+  <rect x="92" y="120" width="344" height="260" rx="14" fill="#181D26"/>
+  <rect x="114" y="142" width="136" height="68" rx="12" fill="#864FFE"/>
+  <rect x="130" y="158" width="76" height="8" rx="4" fill="#F9EB57"/>
+  <rect x="130" y="176" width="98" height="14" rx="5" fill="#FFFFFF"/>
+  <rect x="266" y="142" width="148" height="68" rx="12" fill="#232B3A"/>
+  <rect x="282" y="158" width="84" height="8" rx="4" fill="#83E7EE"/>
+  <rect x="282" y="176" width="110" height="14" rx="5" fill="#C6F56F"/>
+  <!-- Ad funnel waves -->
+  <rect x="114" y="228" width="300" height="130" rx="14" fill="#13171E"/>
+  <path d="M134 326C174 326 196 276 238 286C280 296 310 246 392 254" stroke="#C6F56F" stroke-width="4" stroke-linecap="round"/>
+  <path d="M134 336C184 324 218 308 264 310C310 312 346 286 392 276" stroke="#83E7EE" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 6"/>
+  <!-- Smartphone gimbal Reels unit on right -->
+  <rect x="498" y="64" width="218" height="372" rx="30" fill="#13171E" stroke="#C6F56F" stroke-width="2"/>
+  <rect x="514" y="80" width="186" height="340" rx="22" fill="url(#reelScreen)"/>
+  <circle cx="607" cy="218" r="34" fill="#FFFFFF" fill-opacity="0.22" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M598 204L624 218L598 232V204Z" fill="#FFFFFF"/>
+  <rect x="536" y="302" width="142" height="24" rx="12" fill="#F9EB57"/>
+  <rect x="554" y="310" width="106" height="8" rx="4" fill="#13171E"/>
+  <rect x="546" y="340" width="122" height="10" rx="5" fill="#FFFFFF"/>
+  <rect x="536" y="366" width="142" height="30" rx="15" fill="#13171E" fill-opacity="0.8"/>
+  <rect x="552" y="378" width="84" height="6" rx="3" fill="#C6F56F"/>
+</svg>
