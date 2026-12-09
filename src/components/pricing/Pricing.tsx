@@ -1,6 +1,9 @@
 import {
   CORE_PRICING_PLANS,
+  LAUNCH_RATE_CARD,
+  PAYMENT_MILESTONES,
   PRICING_COMPARISON_ROWS,
+  PRICING_CONDITIONS,
   SERVICE_PACKAGE_CATEGORIES,
 } from '@/data/pricing/velloremedia-pricing';
 import { CheckIcon } from '@/icons';
@@ -27,16 +30,16 @@ const Pricing = () => {
               />
             </div>
             <RevealAnimation delay={0.15}>
-              <span className="badge badge-primary">Weekly Growth Deals · Low-Price Starter Packages</span>
+              <span className="badge badge-primary">Weekly Growth Deals · Transparent Launch Pricing</span>
             </RevealAnimation>
             <RevealAnimation delay={0.2}>
-              <h1>Weekly Growth Deals &amp; Affordable Digital Packages</h1>
+              <h1>Weekly Growth Deals &amp; VelloreMedia Launch Pricing</h1>
             </RevealAnimation>
             <RevealAnimation delay={0.25}>
               <p>
-                Built specifically for small businesses, startups, and first-time buyers across Vellore and Tamil Nadu.
-                Select any starter package or weekly growth deal below to redirect to our registration &amp; enquiry
-                form and lock in your benefits. (Exact starting Rupee values are configurable until confirmed.)
+                Transparent introductory pricing built for small businesses, startups, and expanding companies across
+                Vellore and Tamil Nadu. Pick a Weekly Growth Deal or claim a coupon code below—our team will contact
+                you within 30 minutes.
               </p>
             </RevealAnimation>
           </div>
@@ -44,14 +47,14 @@ const Pricing = () => {
           {/* Interactive Quote & Weekly Offer Selector */}
           <WeeklyOfferQuickSelector />
 
-          {/* 3-Tier Comparison Grid */}
+          {/* 3-Tier Weekly Growth Deals + Package-Specific Scope */}
           <div className="grid grid-cols-12 gap-y-8">
             <RevealAnimation delay={0.3}>
               <div className="col-span-12 md:col-span-6 xl:col-span-3">
                 <div>
-                  <div className="hidden h-[280px] w-[290px] xl:block" />
+                  <div className="hidden h-[360px] w-[290px] xl:block" />
                   <div className="space-y-[10px]">
-                    <h2 className="text-heading-6">Included Scope</h2>
+                    <h2 className="text-heading-6">Package-Specific Scope</h2>
                     <ul>
                       {PRICING_COMPARISON_ROWS.map((feature) => (
                         <li key={feature.id} className="border-b-stroke-4 dark:border-stroke-7 h-14 border-b px-0 py-4">
@@ -81,10 +84,15 @@ const Pricing = () => {
                             </div>
                             <div className="relative z-30 space-y-5">
                               <div>
-                                <p className="text-tagline-2 text-ns-green mb-2 font-medium">{plan.badge}</p>
-                                <p className="text-tagline-1 text-accent/85 mb-2 font-medium">{plan.title}</p>
-                                <h3 className="text-heading-6 text-accent font-medium">{plan.priceLabel}</h3>
+                                <p className="text-tagline-2 text-ns-green mb-1.5 font-medium">{plan.badge}</p>
+                                <p className="text-tagline-1 text-accent/85 mb-1 font-medium">{plan.title}</p>
+                                <h3 className="text-heading-5 text-accent font-semibold">{plan.priceLabel}</h3>
                                 <p className="text-tagline-2 text-accent/75 mt-2">{plan.description}</p>
+                                <ul className="mt-3 space-y-1 text-xs text-accent/85">
+                                  {plan.includedItems.map((inc) => (
+                                    <li key={inc}>• {inc}</li>
+                                  ))}
+                                </ul>
                                 <p className="text-tagline-3 text-ns-yellow mt-3 font-medium">{plan.weeklyBenefit}</p>
                               </div>
                               <Link
@@ -99,16 +107,21 @@ const Pricing = () => {
                         <div className="px-3">
                           <div className="bg-background-3 dark:bg-background-8 space-y-5 rounded-[20px] px-6 py-8">
                             <div>
-                              <p className="text-tagline-2 text-primary-500 mb-2 font-medium">{plan.badge}</p>
-                              <p className="text-tagline-1 text-secondary dark:text-accent mb-2 font-medium">
+                              <p className="text-tagline-2 text-primary-500 mb-1.5 font-medium">{plan.badge}</p>
+                              <p className="text-tagline-1 text-secondary dark:text-accent mb-1 font-medium">
                                 {plan.title}
                               </p>
-                              <h3 className="text-heading-6 text-secondary dark:text-accent font-medium">
+                              <h3 className="text-heading-5 text-secondary dark:text-accent font-semibold">
                                 {plan.priceLabel}
                               </h3>
                               <p className="text-tagline-2 text-secondary/70 dark:text-accent/70 mt-2">
                                 {plan.description}
                               </p>
+                              <ul className="text-secondary/80 dark:text-accent/80 mt-3 space-y-1 text-xs">
+                                {plan.includedItems.map((inc) => (
+                                  <li key={inc}>• {inc}</li>
+                                ))}
+                              </ul>
                               <p className="text-tagline-3 text-primary-500 mt-3 font-medium">{plan.weeklyBenefit}</p>
                             </div>
                             <Link
@@ -153,7 +166,7 @@ const Pricing = () => {
             })}
           </div>
 
-          {/* Individual Service Packages */}
+          {/* 6 Core Display Package Cards */}
           <div className="space-y-12 pt-6">
             {SERVICE_PACKAGE_CATEGORIES.map((category) => (
               <div key={category.id} className="space-y-6">
@@ -167,9 +180,16 @@ const Pricing = () => {
                       key={pkg.id}
                       className="bg-background-3 dark:bg-background-8 flex flex-col justify-between space-y-6 rounded-[20px] p-7">
                       <div className="space-y-3">
-                        <span className="badge badge-yellow">Weekly Growth Deal</span>
+                        <span className="badge badge-yellow">Weekly Offer Eligible</span>
                         <h3 className="text-heading-5">{pkg.name}</h3>
-                        <p className="text-tagline-1 text-primary-500 font-medium">{pkg.startingPrice}</p>
+                        <div>
+                          <p className="text-heading-5 text-primary-500 font-semibold">{pkg.startingPrice}</p>
+                          {pkg.priceNote && (
+                            <p className="text-tagline-3 text-secondary/65 dark:text-accent/65 mt-0.5">
+                              {pkg.priceNote}
+                            </p>
+                          )}
+                        </div>
                         <p className="text-tagline-3 text-secondary dark:text-accent font-medium">
                           {pkg.weeklyOfferNote}
                         </p>
@@ -185,7 +205,7 @@ const Pricing = () => {
                       </div>
                       <div className="flex flex-wrap gap-3">
                         <Link
-                          href={`/contact-us?offer=weekly-offer&package=${encodeURIComponent(pkg.name)}&service=${pkg.serviceSlug}`}
+                          href={`/contact-us?offer=weekly-offer&package=${encodeURIComponent(pkg.name)}&service=${pkg.serviceSlug}&coupon=VELLORE15`}
                           className="btn btn-primary btn-sm hover:btn-secondary">
                           Claim Offer &amp; Register
                         </Link>
@@ -200,6 +220,73 @@ const Pricing = () => {
                 </div>
               </div>
             ))}
+          </div>
+
+          {/* Complete Service Rate Card */}
+          <div className="space-y-6 pt-4">
+            <div className="space-y-2">
+              <span className="badge badge-cyan">Complete Rate Card</span>
+              <h2 className="text-heading-4">Full VelloreMedia Launch Price List</h2>
+              <p className="max-w-[760px]">
+                Introductory pricing designed to be accessible for local businesses across Vellore and Tamil Nadu while
+                maintaining clean code and dependable support.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+              {LAUNCH_RATE_CARD.map((group) => (
+                <div
+                  key={group.id}
+                  className="bg-background-3 dark:bg-background-8 flex flex-col justify-between rounded-[20px] border border-black/5 p-6 dark:border-white/10">
+                  <div className="space-y-4">
+                    <h3 className="text-heading-6">{group.title}</h3>
+                    <ul className="divide-y divide-black/5 dark:divide-white/10">
+                      {group.items.map((item) => (
+                        <li key={item.service} className="flex items-center justify-between gap-3 py-2.5 text-sm">
+                          <span className="text-secondary/80 dark:text-accent/80">{item.service}</span>
+                          <span className="text-primary-500 shrink-0 font-semibold">{item.price}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                  {group.note && (
+                    <p className="text-tagline-3 text-secondary/65 dark:text-accent/65 mt-4 border-t border-black/5 pt-3 dark:border-white/10">
+                      {group.note}
+                    </p>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Payment Milestones & Important Pricing Conditions */}
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
+            <div className="bg-background-3 dark:bg-background-8 space-y-4 rounded-[20px] p-7 lg:col-span-5">
+              <span className="badge badge-green">Suggested Payment Structure</span>
+              <h2 className="text-heading-5">Clear 50 / 40 / 10 Milestone Billing</h2>
+              <div className="space-y-3 pt-1">
+                {PAYMENT_MILESTONES.map((m) => (
+                  <div
+                    key={m.step}
+                    className="dark:bg-background-9 rounded-xl border border-black/5 bg-white p-4 dark:border-white/10">
+                    <p className="text-tagline-1 text-primary-500 font-semibold">{m.step}</p>
+                    <p className="text-tagline-2 text-secondary/75 dark:text-accent/75 mt-0.5">{m.detail}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="bg-background-3 dark:bg-background-8 space-y-4 rounded-[20px] p-7 lg:col-span-7">
+              <span className="badge badge-yellow">Transparency &amp; Terms</span>
+              <h2 className="text-heading-5">Important Pricing Conditions</h2>
+              <ol className="space-y-2.5 text-sm">
+                {PRICING_CONDITIONS.map((cond, idx) => (
+                  <li key={cond} className="text-secondary/80 dark:text-accent/80 flex gap-2.5">
+                    <span className="text-primary-500 font-semibold">{idx + 1}.</span>
+                    <span>{cond}</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
           </div>
         </div>
       </section>

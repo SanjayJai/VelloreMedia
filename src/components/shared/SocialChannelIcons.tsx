@@ -3,10 +3,7 @@ import Link from 'next/link';
 
 export const SOCIAL_CHANNELS: { key: keyof SocialProfiles; label: string }[] = [
   { key: 'instagram', label: 'Instagram' },
-  { key: 'linkedin', label: 'LinkedIn' },
-  { key: 'youtube', label: 'YouTube' },
   { key: 'facebook', label: 'Facebook' },
-  { key: 'x', label: 'X' },
 ];
 
 const SocialIcon = ({ channel }: { channel: keyof SocialProfiles }) => {

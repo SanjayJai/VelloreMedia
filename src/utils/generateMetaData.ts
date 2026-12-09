@@ -50,6 +50,9 @@ const defaultMetadata: Metadata = {
   creator: siteConfig.brandName,
   publisher: siteConfig.legalName,
   robots: DEFAULT_ROBOTS,
+  verification: {
+    google: 'bS0h5aHsaJPfaI2EzCqXazkZjue5A5zzy91zouIe-4U',
+  },
   alternates: {
     canonical: DEFAULT_URL,
   },

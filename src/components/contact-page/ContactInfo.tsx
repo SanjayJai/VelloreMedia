@@ -36,12 +36,13 @@ const contactInfoItems = [
   {
     id: 3,
     icon: phoneIcon,
-    title: 'Phone & WhatsApp',
-    content: siteConfig.contact.phone ?? siteConfig.contact.phonePlaceholder,
-    subNote: siteConfig.contact.whatsapp ?? siteConfig.contact.whatsappPlaceholder,
-    link: siteConfig.contact.phone ? `tel:${siteConfig.contact.phone}` : null,
+    title: '30-Min Callback & Instagram',
+    content: 'Request Callback via Contact Form or Email',
+    subNote: 'Follow @velloremedia.in on Instagram · Mobile number adding soon',
+    link: siteConfig.social.instagram,
     gradient: gradientThree,
     gradientClass: 'top-[-184px] left-[-185px]',
+    qrImage: '/velloremedia/shared/velloremedia-instagram-qr.png',
   },
 ];
 
@@ -91,12 +92,31 @@ const ContactInfo = () => {
                       <p className="text-heading-6 text-accent">{item.title}</p>
                       {item.link ? (
                         <p className="text-accent/80">
-                          <Link href={item.link}>{item.content}</Link>
+                          <Link href={item.link} target={item.link.startsWith('http') ? '_blank' : undefined}>
+                            {item.content}
+                          </Link>
                         </p>
                       ) : (
                         <p className="text-accent/70 text-tagline-2">{item.content}</p>
                       )}
                       <p className="text-accent/55 text-tagline-3">{item.subNote}</p>
+                      {'qrImage' in item && item.qrImage && (
+                        <div className="pt-2">
+                          <a
+                            href={siteConfig.social.instagram ?? '/contact-us'}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-block overflow-hidden rounded-xl bg-white p-2 shadow-sm">
+                            <Image
+                              src={item.qrImage}
+                              alt="VelloreMedia Instagram QR Code (@velloremedia.in)"
+                              width={120}
+                              height={120}
+                              className="size-[110px] object-contain"
+                            />
+                          </a>
+                        </div>
+                      )}
                     </div>
                   </div>
                 </RevealAnimation>

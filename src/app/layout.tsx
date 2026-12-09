@@ -8,6 +8,7 @@ import { buildOrganizationSchema } from '@/config/site';
 import { interTight } from '@/utils/font';
 import { generateMetadata } from '@/utils/generateMetaData';
 import { Metadata } from 'next';
+import Script from 'next/script';
 import { ReactNode, Suspense } from 'react';
 import './globals.css';
 
@@ -23,6 +24,13 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={`${interTight.variable} antialiased`} suppressHydrationWarning>
+        <Script
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-WW4TGGK8"
+          strategy="afterInteractive"
+        />
+        <Script id="velloremedia-gtm-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());`}
+        </Script>
         <JsonLd data={buildOrganizationSchema()} />
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem disableTransitionOnChange>
           <Suspense>

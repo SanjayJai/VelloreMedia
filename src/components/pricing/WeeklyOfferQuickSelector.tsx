@@ -21,6 +21,7 @@ const WeeklyOfferQuickSelector = () => {
       service: selectedService,
       package: selectedPackage,
       location: selectedCity,
+      coupon: 'VELLORE15',
     });
     router.push(`/contact-us?${params.toString()}`);
   };
