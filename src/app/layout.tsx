@@ -26,9 +26,9 @@ export default function RootLayout({
       <body className={`${interTight.variable} antialiased`} suppressHydrationWarning>
         <Script
           src="https://www.googletagmanager.com/gtm.js?id=GTM-WW4TGGK8"
-          strategy="afterInteractive"
+          strategy="beforeInteractive"
         />
-        <Script id="velloremedia-gtm-init" strategy="afterInteractive">
+        <Script id="velloremedia-gtm-init" strategy="beforeInteractive">
           {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());`}
         </Script>
         <JsonLd data={buildOrganizationSchema()} />

@@ -1,5 +1,4 @@
-import faqImg from '@public/images/ns-img-52.png';
-import faqImgDark from '@public/images/ns-img-dark-31.png';
+import faqImg from '@public/velloremedia/services/business-growth-consulting-velloremedia.webp';
 import Image from 'next/image';
 import RevealAnimation from '../animation/RevealAnimation';
 import JsonLd from '../shared/seo/JsonLd';
@@ -7,24 +6,24 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '..
 
 export const PRICING_FAQS = [
   {
-    question: 'Why are starting prices shown as configurable before consultation?',
+    question: 'What is included in the ₹5,999 Weekly Starter Website Offer?',
     answer:
-      'Every website, custom software portal, or ad campaign varies by page count, integrations, and goals. We confirm exact transparent pricing in an itemized proposal after a short discovery discussion—with zero surprise add-ons.',
+      'The ₹5,999 Small Business Starter deal is a one-time introductory offer covering a 5-page responsive website, WhatsApp & enquiry form integration, basic on-page SEO, sitemap & SSL setup, Google Business Profile readiness guidance, and basic launch support. Domain, hosting, and applicable GST are separate.',
   },
   {
-    question: 'Do you offer affordable options for small businesses and first-time founders?',
+    question: 'What is the difference between the ₹9,999 Growth Bundle and custom software?',
     answer:
-      'Yes. Our Starter Launch packages are specifically structured so first-time small businesses in Vellore and across Tamil Nadu can launch professionally without enterprise agency retainers.',
+      'The ₹9,999 Growth Web + Marketing deal pairs up to a 5-page business website with 1 month of starter marketing (4 Instagram Reels edits, 4 social creatives, basic technical SEO, and conversion tracking). Custom CRM, ERP, billing software, and mobile apps start from ₹25,000 and are quoted by milestone after requirement discovery.',
   },
   {
-    question: 'How does payment and milestone billing work?',
+    question: 'How does the 50 / 40 / 10 milestone payment structure work?',
     answer:
-      'Projects are broken into clear milestones (discovery/design approval, build review, and final launch handover) so you see steady progress at every step.',
+      'For website and custom engineering projects, billing follows a transparent 3-step structure: 50% advance to start discovery and design, 40% after staging development preview approval, and the final 10% before live launch and repository/domain handover.',
   },
   {
-    question: 'For Google Ads and Meta Ads, do we pay ad spend separately?',
+    question: 'Are domain, hosting, ad spend, filming, and GST included?',
     answer:
-      'Yes. Your ad spend is billed directly to your own Google or Meta ad account for full transparency, while VelloreMedia charges a clearly agreed monthly management fee.',
+      'No—domain, hosting, third-party API/SMS/payment gateway fees, Google/Meta ad spend, on-site Reels filming/voiceovers/travel, and applicable GST are separate and billed transparently.',
   },
 ];
 
@@ -79,17 +78,11 @@ const Faq = () => {
           </div>
 
           <RevealAnimation delay={0.3}>
-            <figure className="relative w-full max-w-[684px] flex-1 overflow-hidden">
+            <figure className="relative w-full max-w-[600px] flex-1 overflow-hidden rounded-3xl border border-black/5 shadow-md dark:border-white/10">
               <Image
-                className="size-full object-cover dark:hidden"
+                className="size-full object-cover"
                 src={faqImg}
-                alt="VelloreMedia transparent pricing illustration"
-                loading="lazy"
-              />
-              <Image
-                className="hidden size-full object-cover dark:inline-block"
-                src={faqImgDark}
-                alt="VelloreMedia transparent pricing illustration"
+                alt="VelloreMedia transparent pricing and consultation in Vellore"
                 loading="lazy"
               />
             </figure>
