@@ -37,7 +37,7 @@ export const siteConfig = {
   legalName: 'Vellore Media Digital Solutions',
   tagline: 'Design. Develop. Digitally Grow.',
   domain: 'https://velloremedia.in',
-  defaultOgImage: '/images/velloremedia/hero-agency.jpg',
+  defaultOgImage: '/velloremedia/shared/velloremedia-share-og.jpg',
   description:
     'VelloreMedia is a digital solutions, custom software, mobile app development, and performance marketing agency based in Vellore, serving businesses across Tamil Nadu and India.',
   primaryMarket: {
