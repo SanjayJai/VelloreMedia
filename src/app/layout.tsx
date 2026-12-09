@@ -7,6 +7,7 @@ import JsonLd from '@/components/shared/seo/JsonLd';
 import { buildOrganizationSchema } from '@/config/site';
 import { interTight } from '@/utils/font';
 import { generateMetadata } from '@/utils/generateMetaData';
+import { Analytics } from '@vercel/analytics/next';
 import { Metadata } from 'next';
 import Script from 'next/script';
 import { ReactNode, Suspense } from 'react';
@@ -42,6 +43,7 @@ export default function RootLayout({
             </SmoothScrollProvider>
           </Suspense>
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   );
