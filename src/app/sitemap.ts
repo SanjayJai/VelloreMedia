@@ -7,8 +7,6 @@ import type { MetadataRoute } from 'next';
 const toAbsoluteUrl = (pathOrUrl: string) =>
   pathOrUrl.startsWith('http') ? pathOrUrl : `${siteConfig.domain}${pathOrUrl.startsWith('/') ? '' : '/'}${pathOrUrl}`;
 
-const SHARE_OG_IMAGE = `${siteConfig.domain}/velloremedia/shared/velloremedia-share-og.jpg`;
-
 const WORK_SHOWCASE_IMAGES = [
   '/velloremedia/work/velloremedia-showcase-project-01.png',
   '/velloremedia/work/velloremedia-showcase-project-02.png',
@@ -28,11 +26,7 @@ const CORE_ROUTES: Array<{ path: string; priority: number; images?: string[] }> 
   {
     path: '/',
     priority: 1.0,
-    images: [
-      SHARE_OG_IMAGE,
-      toAbsoluteUrl('/images/hero-agency.jpg'),
-      ...SERVICE_CATALOG.map((service) => toAbsoluteUrl(service.image)),
-    ],
+    images: [toAbsoluteUrl('/images/hero-agency.jpg')],
   },
   {
     path: '/services',
@@ -48,10 +42,10 @@ const CORE_ROUTES: Array<{ path: string; priority: number; images?: string[] }> 
     ],
   },
   { path: '/work', priority: 0.9, images: WORK_SHOWCASE_IMAGES },
-  { path: '/pricing', priority: 0.9, images: [SHARE_OG_IMAGE] },
-  { path: '/partners', priority: 0.85, images: [SHARE_OG_IMAGE] },
-  { path: '/blog', priority: 0.85, images: [SHARE_OG_IMAGE] },
-  { path: '/contact-us', priority: 0.85, images: [SHARE_OG_IMAGE] },
+  { path: '/pricing', priority: 0.9 },
+  { path: '/partners', priority: 0.85 },
+  { path: '/blog', priority: 0.85 },
+  { path: '/contact-us', priority: 0.85 },
   { path: '/why-choose-us', priority: 0.8 },
   { path: '/process', priority: 0.8 },
   { path: '/faq', priority: 0.8 },
@@ -78,34 +72,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: now,
     changeFrequency: 'daily',
     priority: 0.95,
-    images: [toAbsoluteUrl(service.image), SHARE_OG_IMAGE],
+    images: [toAbsoluteUrl(service.image)],
   }));
 
   const serviceLocationEntries: MetadataRoute.Sitemap = SERVICE_LOCATION_PAGES.filter(
     (item) => item.indexable && item.stateSlug === 'tamil-nadu',
   ).map((item) => {
-    const matchedImage = serviceImageBySlug.get(item.serviceSlug) ?? SHARE_OG_IMAGE;
+    const matchedImage = serviceImageBySlug.get(item.serviceSlug);
     return {
       url: `${siteConfig.domain}/${item.slug}`,
       lastModified: now,
       changeFrequency: 'daily',
       priority: item.city === 'Vellore' ? 0.95 : 0.9,
-      images: [matchedImage],
+      ...(matchedImage ? { images: [matchedImage] } : {}),
     };
   });
 
   const connectedLocalityEntries: MetadataRoute.Sitemap = CONNECTED_LOCALITY_PAGES.filter(
     (item) => item.indexable,
-  ).map((item) => {
-    const matchedImage = serviceImageBySlug.get(item.serviceSlug) ?? SHARE_OG_IMAGE;
-    return {
-      url: `${siteConfig.domain}${item.fullPath}`,
-      lastModified: now,
-      changeFrequency: 'daily',
-      priority: item.districtSlug === 'vellore' ? 0.85 : 0.8,
-      images: [matchedImage],
-    };
-  });
+  ).map((item) => ({
+    url: `${siteConfig.domain}${item.fullPath}`,
+    lastModified: now,
+    changeFrequency: 'daily',
+    priority: item.districtSlug === 'vellore' ? 0.85 : 0.8,
+  }));
 
   return [...staticEntries, ...serviceDetailEntries, ...serviceLocationEntries, ...connectedLocalityEntries];
 }
