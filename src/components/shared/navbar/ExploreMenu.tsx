@@ -32,7 +32,7 @@ const exploreSections: ExploreSection[] = [
     title: 'Web & Software',
     items: [
       { label: 'Website Development', href: '/services/website-development' },
-      { label: 'Custom Software Development', href: '/services/custom-software-development' },
+      { label: 'Software Development', href: '/services/custom-software-development' },
       { label: 'Mobile App Development', href: '/services/mobile-app-development' },
       { label: 'Digital Consulting', href: '/services/digital-consulting' },
     ],

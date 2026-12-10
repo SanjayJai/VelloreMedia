@@ -644,33 +644,23 @@ export const CONNECTED_LOCALITY_SEEDS: ConnectedLocalitySeed[] = [
   },
 ];
 
-const VELLORE_LOCALITY_SERVICES: ServiceSlug[] = [
+const TOP_DISTRICT_LOCALITY_SERVICES: ServiceSlug[] = [
   'website-development',
   'custom-software-development',
   'mobile-app-development',
   'digital-marketing',
   'seo-services',
+  'social-media-marketing',
   'instagram-video-editing',
   'google-ads-management',
   'meta-ads-management',
-];
-
-const OTHER_TOP_DISTRICT_LOCALITY_SERVICES: ServiceSlug[] = [
-  'website-development',
-  'digital-marketing',
-  'seo-services',
 ];
 
 function buildConnectedLocalityPages(): ConnectedLocalityPageData[] {
   const result: ConnectedLocalityPageData[] = [];
 
   for (const seed of CONNECTED_LOCALITY_SEEDS) {
-    const servicesForDistrict =
-      seed.districtSlug === 'vellore'
-        ? VELLORE_LOCALITY_SERVICES
-        : OTHER_TOP_DISTRICT_LOCALITY_SERVICES;
-
-    for (const serviceSlug of servicesForDistrict) {
+    for (const serviceSlug of TOP_DISTRICT_LOCALITY_SERVICES) {
       const svc = getServiceBySlug(serviceSlug);
       if (!svc) {
         continue;
@@ -685,20 +675,20 @@ function buildConnectedLocalityPages(): ConnectedLocalityPageData[] {
         serviceCitySlug,
         serviceSlug,
         fullPath: `/${serviceCitySlug}/${seed.localitySlug}`,
-        seoTitle: `${svc.title} in ${seed.localityName}, ${seed.districtName} | VelloreMedia`,
-        seoDescription: `Looking for ${primaryKeyword.toLowerCase()}? VelloreMedia builds fast, SEO-first websites and growth campaigns for businesses across ${seed.localityName} (${seed.nearbyAreas.slice(0, 3).join(', ')}) in ${seed.districtName}, Tamil Nadu.`,
-        h1: `${svc.title} in ${seed.localityName}`,
-        intro: `${seed.localFocus} VelloreMedia delivers SEO-ready ${svc.title.toLowerCase()} with clear milestone scope and affordable weekly starter deals for businesses serving ${seed.localityName}, ${seed.districtName}.`,
-        localContextHeading: `${svc.title} Tailored for ${seed.localityName}, ${seed.districtName}`,
+        seoTitle: `${primaryKeyword} | ${svc.title} — VelloreMedia`,
+        seoDescription: `Looking for the best ${primaryKeyword.toLowerCase()}? VelloreMedia delivers fast, SEO-first ${svc.title.toLowerCase()} across ${seed.localityName} (${seed.nearbyAreas.slice(0, 3).join(', ')}) in ${seed.districtName}, Tamil Nadu. 30-min callback & transparent pricing.`,
+        h1: primaryKeyword,
+        intro: `${seed.localFocus} VelloreMedia is a trusted ${primaryKeyword.toLowerCase()} delivering SEO-ready architecture, transparent launch pricing, and dedicated support for businesses across ${seed.localityName}, ${seed.districtName}.`,
+        localContextHeading: `Why Choose VelloreMedia for ${svc.title} in ${seed.localityName}, ${seed.districtName}`,
         localContextBody: `Operating across ${seed.nearbyAreas.join(', ')} in the ${seed.zoneName}, businesses in ${seed.localityName} compete directly for local Google Search, Maps, WhatsApp, and social enquiries. VelloreMedia structures your pages, conversion routes, and local SEO schema specifically around ${seed.localityName} buyers across ${seed.keyIndustries.join(', ')}.`,
         faqs: [
           {
-            question: `Do you build ${svc.title.toLowerCase()} specifically for businesses serving ${seed.localityName}?`,
-            answer: `Yes. VelloreMedia plans, designs, and optimizes ${svc.title.toLowerCase()} specifically for local businesses in ${seed.localityName} and nearby ${seed.nearbyAreas.slice(0, 3).join(', ')} across ${seed.districtName} District.`,
+            question: `Why choose VelloreMedia as your ${primaryKeyword}?`,
+            answer: `VelloreMedia plans, designs, and optimizes ${svc.title.toLowerCase()} specifically for local businesses in ${seed.localityName} and nearby ${seed.nearbyAreas.slice(0, 3).join(', ')} across ${seed.districtName} District—with transparent pricing and a 30-minute enquiry callback.`,
           },
           {
-            question: `Can small businesses in ${seed.localityName} start with a low-cost Weekly Deal?`,
-            answer: `Yes. You can select any Weekly Growth Deal starter package or submit a custom enquiry on our Contact page pre-filled for ${seed.localityName}, ${seed.districtName}.`,
+            question: `Can small businesses in ${seed.localityName} start with an affordable Weekly Deal?`,
+            answer: `Yes. Small businesses in ${seed.localityName}, ${seed.districtName} can start with our ₹5,999 Starter Website, ₹9,999 Growth Bundle, or request a milestone quote for software and mobile apps.`,
           },
           ...(svc.faqs.slice(0, 1)),
         ],
