@@ -26,7 +26,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className={`${interTight.variable} antialiased`} suppressHydrationWarning>
         <Script
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-WW4TGGK8"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-TCJKTW26"
           strategy="beforeInteractive"
         />
         <Script id="velloremedia-gtm-init" strategy="beforeInteractive">
