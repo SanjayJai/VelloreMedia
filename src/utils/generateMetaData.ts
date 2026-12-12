@@ -50,17 +50,6 @@ const defaultMetadata: Metadata = {
   creator: siteConfig.brandName,
   publisher: siteConfig.legalName,
   robots: DEFAULT_ROBOTS,
-  icons: {
-    icon: [
-      { url: '/favicon.ico', sizes: 'any' },
-      { url: '/vm-icon-48.png', type: 'image/png', sizes: '48x48' },
-      { url: '/vm-icon-96.png', type: 'image/png', sizes: '96x96' },
-      { url: '/vm-icon-192.png', type: 'image/png', sizes: '192x192' },
-      { url: '/icon.png', type: 'image/png', sizes: '512x512' },
-    ],
-    shortcut: [{ url: '/favicon.ico' }],
-    apple: [{ url: '/apple-icon.png', sizes: '180x180', type: 'image/png' }],
-  },
   verification: {
     google: 'bS0h5aHsaJPfaI2EzCqXazkZjue5A5zzy91zouIe-4U',
   },
