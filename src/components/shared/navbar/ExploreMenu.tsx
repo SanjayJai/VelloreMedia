@@ -64,6 +64,7 @@ const exploreSections: ExploreSection[] = [
       { label: 'Instagram Reels Editing', href: '/services/instagram-video-editing' },
       { label: 'Google Ads Management', href: '/services/google-ads-management' },
       { label: 'Meta Ads Management', href: '/services/meta-ads-management' },
+      { label: 'College & IEEE Projects ↗', href: 'https://projects.velloremedia.in' },
     ],
     cta: {
       href: '/pricing',

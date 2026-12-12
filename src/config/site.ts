@@ -37,6 +37,7 @@ export const siteConfig = {
   legalName: 'Vellore Media Digital Solutions',
   tagline: 'Design. Develop. Digitally Grow.',
   domain: 'https://velloremedia.in',
+  projectsDomain: 'https://projects.velloremedia.in',
   defaultOgImage: '/velloremedia/shared/velloremedia-share-og.jpg',
   description:
     'VelloreMedia is a digital solutions, custom software, mobile app development, and performance marketing agency based in Vellore, serving businesses across Tamil Nadu and India.',
@@ -130,7 +131,7 @@ export function getConfiguredSocialUrls(): { label: string; href: string; key: k
 }
 
 export function buildOrganizationSchema(): Record<string, unknown> {
-  const sameAs = getConfiguredSocialUrls().map((item) => item.href);
+  const sameAs = [...getConfiguredSocialUrls().map((item) => item.href), siteConfig.projectsDomain];
 
   const schema: Record<string, unknown> = {
     '@context': 'https://schema.org',
@@ -141,6 +142,11 @@ export function buildOrganizationSchema(): Record<string, unknown> {
     logo: `${siteConfig.domain}/images/shared/velloremedia-logo.png`,
     description: siteConfig.description,
     slogan: siteConfig.tagline,
+    subOrganization: {
+      '@type': 'EducationalOrganization',
+      name: 'VelloreMedia Projects & Internships',
+      url: siteConfig.projectsDomain,
+    },
     areaServed: [
       { '@type': 'City', name: 'Vellore' },
       { '@type': 'State', name: 'Tamil Nadu' },

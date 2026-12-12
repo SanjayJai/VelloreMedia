@@ -12,6 +12,7 @@ export const mobileMenuData: MobileMenuGroup[] = [
       { id: 'our-work', label: 'Our Work', href: '/work' },
       { id: 'weekly-offers', label: 'Weekly Growth Deals & Pricing', href: '/pricing' },
       { id: 'blog', label: 'Guides & Blog', href: '/blog' },
+      { id: 'college-projects', label: 'College & IEEE Projects ↗', href: 'https://projects.velloremedia.in' },
       { id: 'contact-us', label: 'Contact Us', href: '/contact-us' },
     ],
   },

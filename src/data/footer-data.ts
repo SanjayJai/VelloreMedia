@@ -10,6 +10,7 @@ export const footerLinks: FooterData[] = [
       { label: 'Mobile App Development', href: '/services/mobile-app-development' },
       { label: 'SEO & Digital Marketing', href: '/services/digital-marketing' },
       { label: 'Reels & Paid Ads', href: '/services/instagram-video-editing' },
+      { label: 'College & IEEE Projects ↗', href: 'https://projects.velloremedia.in' },
     ],
   },
   {
@@ -20,6 +21,8 @@ export const footerLinks: FooterData[] = [
       { label: 'Our Work', href: '/work' },
       { label: 'Trusted Partners', href: '/partners' },
       { label: 'Weekly Growth Deals', href: '/pricing' },
+      { label: 'Final Year Project Ideas ↗', href: 'https://projects.velloremedia.in/project-ideas' },
+      { label: 'College Internships ↗', href: 'https://projects.velloremedia.in/internships' },
       { label: 'Blog & Guides', href: '/blog' },
       { label: 'Contact Us', href: '/contact-us' },
     ],
