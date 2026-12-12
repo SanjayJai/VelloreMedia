@@ -642,7 +642,6 @@ const VmAdminDashboard = ({ initialAdminEmail }: VmAdminDashboardProps) => {
                     <option value="Data Science & Analytics">Data Science &amp; Analytics</option>
                     <option value="Cybersecurity & Blockchain">Cybersecurity &amp; Blockchain</option>
                     <option value="Cloud Computing & DevOps">Cloud Computing &amp; DevOps</option>
-                    <option value="PHP & Laravel">PHP &amp; Laravel</option>
                   </select>
                 </div>
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
