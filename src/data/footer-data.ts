@@ -23,6 +23,7 @@ export const footerLinks: FooterData[] = [
       { label: 'Weekly Growth Deals', href: '/pricing' },
       { label: 'Final Year Project Ideas ↗', href: 'https://projects.velloremedia.in/project-ideas' },
       { label: 'College Internships ↗', href: 'https://projects.velloremedia.in/internships' },
+      { label: 'Free GST, QR & CGPA Tools ↗', href: 'https://tools.velloremedia.in' },
       { label: 'Blog & Guides', href: '/blog' },
       { label: 'Contact Us', href: '/contact-us' },
     ],

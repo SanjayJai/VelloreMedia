@@ -38,6 +38,7 @@ export const siteConfig = {
   tagline: 'Design. Develop. Digitally Grow.',
   domain: 'https://velloremedia.in',
   projectsDomain: 'https://projects.velloremedia.in',
+  toolsDomain: 'https://tools.velloremedia.in',
   defaultOgImage: '/velloremedia/shared/velloremedia-share-og.jpg',
   description:
     'VelloreMedia is a digital solutions, custom software, mobile app development, and performance marketing agency based in Vellore, serving businesses across Tamil Nadu and India.',
@@ -131,7 +132,11 @@ export function getConfiguredSocialUrls(): { label: string; href: string; key: k
 }
 
 export function buildOrganizationSchema(): Record<string, unknown> {
-  const sameAs = [...getConfiguredSocialUrls().map((item) => item.href), siteConfig.projectsDomain];
+  const sameAs = [
+    ...getConfiguredSocialUrls().map((item) => item.href),
+    siteConfig.projectsDomain,
+    siteConfig.toolsDomain,
+  ];
 
   const schema: Record<string, unknown> = {
     '@context': 'https://schema.org',
