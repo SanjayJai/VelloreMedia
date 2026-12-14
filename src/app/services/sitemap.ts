@@ -3,9 +3,11 @@ import { SERVICE_CATALOG } from '@/data/services/service-catalog';
 import type { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const now = new Date();
   return SERVICE_CATALOG.map((service) => ({
     url: `${siteConfig.domain}/services/${service.slug}`,
-    changeFrequency: 'monthly',
-    priority: 0.9,
+    lastModified: now,
+    changeFrequency: 'daily',
+    priority: 0.95,
   }));
 }

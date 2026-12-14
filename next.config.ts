@@ -24,6 +24,15 @@ const nextConfig: NextConfig = {
   images: {
     qualities: [25, 50, 75, 100],
   },
+  async redirects() {
+    return [
+      {
+        source: '/velloremedia/services/discovery-local-strategy-tamil-nadu.jpg-0',
+        destination: '/velloremedia/services/discovery-local-strategy-tamil-nadu.jpg',
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       { source: '/:path*', headers: INDEXABLE_HEADERS },
