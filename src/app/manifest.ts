@@ -22,13 +22,13 @@ export default function manifest(): MetadataRoute.Manifest {
         type: 'image/png',
       },
       {
-        src: '/vm-icon-192.png',
-        sizes: '192x192',
+        src: '/vm-icon-144.png',
+        sizes: '144x144',
         type: 'image/png',
       },
       {
-        src: '/icon.png',
-        sizes: '512x512',
+        src: '/vm-icon-192.png',
+        sizes: '192x192',
         type: 'image/png',
       },
     ],

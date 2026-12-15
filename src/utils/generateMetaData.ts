@@ -52,12 +52,13 @@ const defaultMetadata: Metadata = {
   robots: DEFAULT_ROBOTS,
   icons: {
     icon: [
-      { url: '/vm-icon-48.png?v=20261214', type: 'image/png', sizes: '48x48' },
-      { url: '/vm-icon-96.png?v=20261214', type: 'image/png', sizes: '96x96' },
-      { url: '/vm-icon-192.png?v=20261214', type: 'image/png', sizes: '192x192' },
+      { url: '/vm-icon-48.png?v=20261215', type: 'image/png', sizes: '48x48' },
+      { url: '/vm-icon-96.png?v=20261215', type: 'image/png', sizes: '96x96' },
+      { url: '/vm-icon-144.png?v=20261215', type: 'image/png', sizes: '144x144' },
+      { url: '/vm-icon-192.png?v=20261215', type: 'image/png', sizes: '192x192' },
     ],
-    shortcut: [{ url: '/vm-icon-96.png?v=20261214', type: 'image/png' }],
-    apple: [{ url: '/apple-icon.png?v=20261214', sizes: '180x180', type: 'image/png' }],
+    shortcut: [{ url: '/vm-icon-96.png?v=20261215', type: 'image/png' }],
+    apple: [{ url: '/apple-icon.png?v=20261215', sizes: '180x180', type: 'image/png' }],
   },
   verification: {
     google: 'bS0h5aHsaJPfaI2EzCqXazkZjue5A5zzy91zouIe-4U',
